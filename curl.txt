@@ -1,0 +1,21 @@
+curl.exe ^"https://youraudiotour.com/unlock^" ^
+  -X POST ^
+  -H ^"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0^" ^
+  -H ^"Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8^" ^
+  -H ^"Accept-Language: en-US,en;q=0.5^" ^
+  -H ^"Accept-Encoding: gzip, deflate, br, zstd^" ^
+  -H ^"Referer: https://youraudiotour.com/tours/cresson-sanatorium-prison-history-audio-tour/^" ^
+  -H ^"Content-Type: application/x-www-form-urlencoded^" ^
+  -H ^"Origin: https://youraudiotour.com^" ^
+  -H ^"DNT: 1^" ^
+  -H ^"Sec-GPC: 1^" ^
+  -H ^"Connection: keep-alive^" ^
+  -H ^"Cookie: _sample_app_session=oTxWZY2t7BtdEuas8nBaoTCKtUJQ9e7egi0GXNUdyPrxVs70p6ytICqHPWUMJEUhe64h9EnPvVHRNMgCy^%^2FqnvCMQxy4yQak4952zP85d89G6h2DAt6arIbIhX^%^2BgtaALz4DvwqARwn65Fmt1I2Olp3CeFyxUqkjZrixvSWk^%^2FSripKb9gRCO^%^2BlcDWFpdC87KvHEXTacN3Jie^%^2ByPRz61Bm5k22fE96KkrTfVELAdUR72Hw71BLn4RCHso0ibPP0dkaoAKmJdijJVap79LKfAbuxsPjuzm55CwgZTDpkYtnRoB0v^%^2FmhDiUHUTJ5CzOIClAo^%^3D--y7^%^2FFY17MkgCyB0MZ--ZwNhIbfiks8fFzxTeiNFNA^%^3D^%^3D^" ^
+  -H ^"Upgrade-Insecure-Requests: 1^" ^
+  -H ^"Sec-Fetch-Dest: document^" ^
+  -H ^"Sec-Fetch-Mode: navigate^" ^
+  -H ^"Sec-Fetch-Site: same-origin^" ^
+  -H ^"Sec-Fetch-User: ?1^" ^
+  -H ^"Priority: u=0, i^" ^
+  -H ^"TE: trailers^" ^
+  --data-raw ^"authenticity_token=5XskwZ2uPWdg2aK_KtUaCwJDduF20f_PoPsPiqzvpBEEHoAhmWtqS_wMREAeMGWKczYtjf0iQIa6kPr-Wt7ZGA^&unlock^%^5Baccess_code^%^5D=access^&tour_id=3563^&commit=Unlock^"
